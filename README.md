@@ -54,9 +54,9 @@ The `sales` table uses foreign keys to connect each transaction to its customer 
 
 | File | Purpose |
 |---|---|
-| `00_setup_and_import.sql` | Creates the database and raw import table |
-| `01_data_checks_and_model.sql` | Performs data checks, creates the relational tables, and loads the data |
-| `02_analysis_queries.sql` | Contains the sales analysis queries |
+| `1_setup_and_import.sql` | Creates the database and raw import table |
+| `2_data_checks_and_model.sql` | Performs data checks, creates the relational tables, and loads the data |
+| `3_analysis_queries.sql` | Contains the sales analysis queries |
 
 ## Business Questions
 
@@ -101,8 +101,8 @@ Retail-Sales-Analysis-MySQL/
 ├── data/
 │   └── retail_sales_dataset.csv
 ├── sql/
-│   ├── 00_setup_and_import.sql
-│   ├── 01_data_checks_and_model.sql
-│   └── 02_analysis_queries.sql
+│   ├── 1_setup_and_import.sql
+│   ├── 2_data_checks_and_model.sql
+│   └── 3_analysis_queries.sql
 └── README.md
 ```
